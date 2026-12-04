@@ -1,0 +1,6 @@
+# dataset files, everyone copies them into data/ from the fashion-mnist repo
+data/*.gz
+# python and jupyter junk
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

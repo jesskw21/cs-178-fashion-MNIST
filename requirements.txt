@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.2
+matplotlib
+jupyter
+# only needed for the cnn in 03_neural_nets
+torch
