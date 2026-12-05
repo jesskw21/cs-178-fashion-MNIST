@@ -4,3 +4,6 @@ data/*.gz
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+# created by 03_final_test: downloaded dataset and the zip of final_outputs
+fashion_data/
+final_outputs.zip
