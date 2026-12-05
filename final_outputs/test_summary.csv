@@ -1,4 +1,5 @@
 model,setting,val_acc (tuning),baseline_test_acc,test_acc,test_macroF1,gain_from_tuning
+CNN,"filters=(32, 64), dropout=0, lr=0.001, 15 epochs",0.9216,,0.9151,0.9126900977537631,
 Neural net (MLP),"hidden=(256, 128), alpha=0.001, lr=0.001, batch=200",0.901,0.884,0.8892,0.8891271176601236,0.005199999999999982
 Random forest,"300 trees, max_features=120, min_samples_leaf=2",0.8849,0.8785,0.881,0.879873188895445,0.0025000000000000577
 kNN,"k=5, distance, PCA=100",0.8614,0.8554,0.8649,0.8648906735211035,0.009499999999999953
